@@ -1,0 +1,227 @@
+/* Brookkeep legal pages — no external fonts, scripts, or trackers */
+:root {
+  --cobalt: #1F5FE0;
+  --cobalt-dark: #163A8A;
+  --navy: #0E1B3D;
+  --aqua: #2EC8D8;
+  --gold: #D4A017;
+  --gold-soft: #E8C547;
+  --bg: #F4F7FD;
+  --card: #FFFFFF;
+  --text: #1A2332;
+  --muted: #5A6578;
+  --line: #D8E2F4;
+  --max: 44rem;
+}
+
+* { box-sizing: border-box; }
+
+html {
+  font-size: 18px;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  color: var(--text);
+  background: var(--bg);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  line-height: 1.65;
+}
+
+a {
+  color: var(--cobalt);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 2px;
+}
+
+a:hover { color: var(--cobalt-dark); }
+
+.site-header {
+  background: linear-gradient(160deg, var(--navy) 0%, #12306B 55%, var(--cobalt-dark) 100%);
+  color: #fff;
+  padding: 1.4rem 1.25rem 1.25rem;
+  border-bottom: 4px solid var(--gold);
+}
+
+.header-inner,
+.footer-inner,
+.wrap {
+  width: min(var(--max), calc(100% - 2.5rem));
+  margin-inline: auto;
+}
+
+.brand {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  text-decoration: none;
+  color: inherit;
+}
+
+.brand-name {
+  font-size: 1.35rem;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+}
+
+.brand-name span {
+  color: var(--aqua);
+}
+
+.brand-tag {
+  color: rgba(255, 255, 255, 0.78);
+  font-size: 0.85rem;
+}
+
+nav {
+  margin-top: 1rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem 1rem;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 0.92rem;
+  font-weight: 600;
+  padding: 0.2rem 0;
+  border-bottom: 2px solid transparent;
+}
+
+nav a:hover,
+nav a[aria-current="page"] {
+  color: var(--gold-soft);
+  border-bottom-color: var(--gold);
+}
+
+main {
+  padding: 2rem 0 3rem;
+}
+
+article,
+.cards {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 1.75rem 1.6rem 2.1rem;
+  box-shadow: 0 8px 24px rgba(14, 27, 61, 0.05);
+}
+
+h1 {
+  margin: 0 0 0.35rem;
+  font-size: 1.85rem;
+  line-height: 1.25;
+  color: var(--navy);
+}
+
+.meta {
+  margin: 0 0 1.4rem;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+h2 {
+  margin: 1.85rem 0 0.5rem;
+  font-size: 1.2rem;
+  color: var(--cobalt-dark);
+}
+
+h3 {
+  margin: 1.15rem 0 0.4rem;
+  font-size: 1.05rem;
+  color: var(--navy);
+}
+
+p, li { margin: 0 0 0.85rem; }
+
+ul, ol { padding-left: 1.25rem; }
+
+li { margin-bottom: 0.4rem; }
+
+.note {
+  background: #EEF5FF;
+  border-left: 4px solid var(--aqua);
+  padding: 0.9rem 1rem;
+  border-radius: 0 10px 10px 0;
+  margin: 1.1rem 0;
+}
+
+.disclaimer {
+  background: #FFF8E8;
+  border-left: 4px solid var(--gold);
+  padding: 0.9rem 1rem;
+  border-radius: 0 10px 10px 0;
+  margin: 1.1rem 0 1.4rem;
+}
+
+.cards {
+  display: grid;
+  gap: 1rem;
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+  padding: 0;
+}
+
+.card {
+  display: block;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 1.25rem 1.2rem 1.3rem;
+  text-decoration: none;
+  color: inherit;
+  box-shadow: 0 8px 24px rgba(14, 27, 61, 0.05);
+}
+
+.card:hover {
+  border-color: var(--cobalt);
+  box-shadow: 0 10px 28px rgba(31, 95, 224, 0.12);
+}
+
+.card h2 {
+  margin: 0 0 0.35rem;
+  font-size: 1.15rem;
+}
+
+.card p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.card .label {
+  display: inline-block;
+  margin-bottom: 0.45rem;
+  color: var(--cobalt-dark);
+  background: #E8F0FF;
+  border-radius: 999px;
+  padding: 0.1rem 0.55rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.lead {
+  font-size: 1.05rem;
+}
+
+.site-footer {
+  border-top: 1px solid var(--line);
+  padding: 1.4rem 0 2rem;
+  color: var(--muted);
+  font-size: 0.88rem;
+}
+
+.site-footer p { margin: 0 0 0.4rem; }
+
+.site-footer a { color: var(--cobalt-dark); }
+
+@media (max-width: 520px) {
+  html { font-size: 17px; }
+  h1 { font-size: 1.55rem; }
+  article { padding: 1.3rem 1.1rem 1.6rem; }
+}
